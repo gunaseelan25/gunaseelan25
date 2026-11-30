@@ -9,7 +9,6 @@
   <a href="https://terminal.gunaseelan.dev"><img src="https://img.shields.io/badge/terminal-gunaseelan.dev-111111?style=flat-square" alt="Terminal"></a>
   <a href="https://www.linkedin.com/in/gunaseelan25"><img src="https://img.shields.io/badge/linkedin-gunaseelan25-0A66C2?style=flat-square" alt="LinkedIn"></a>
   <a href="https://x.com/0xgunaseelan"><img src="https://img.shields.io/badge/x-@0xgunaseelan-111111?style=flat-square&logo=x&logoColor=white" alt="X"></a>
-  <a href="https://github.com/gunaseelan25"><img src="https://img.shields.io/badge/github-gunaseelan25-111111?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://medium.com/@gunaon2509"><img src="https://img.shields.io/badge/medium-@gunaon2509-111111?style=flat-square&logo=medium&logoColor=white" alt="Medium"></a>
   <a href="https://gunaseelan.dev/resume.pdf"><img src="https://img.shields.io/badge/resume-pdf-555555?style=flat-square" alt="Resume"></a>
 </p>
